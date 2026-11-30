@@ -12,6 +12,7 @@ This is where we publish source code, tools, and resources for BUSY products: BU
 We build tools that help people focus, and we share how they work.
 
 🛒 Official store & downloads → [busy.app](https://busy.app/)\
+📦 Apps for BUSY Bar → [apps.busy.app](https://apps.busy.app/)\
 📚 Documentation → [docs.busy.app](https://docs.busy.app/)
 
 ## BUSY Bar
@@ -28,3 +29,10 @@ Control BUSY Bar from your own code:
 
 - [busylib-py](https://github.com/busy-app/busylib-py) — Python library
 - [busylib-ts](https://github.com/busy-app/busylib-ts) — TypeScript library
+
+### Apps Catalog
+
+Explore, build, and publish apps for BUSY Bar in the [Apps Catalog](https://apps.busy.app/).
+
+- [busy-apps-catalog](https://github.com/busy-app/busy-apps-catalog) — Apps Catalog source code
+- [How to contribute](https://docs.busy.app/bar/dev/js-apps/publish-in-catalog) — Publishing your app
